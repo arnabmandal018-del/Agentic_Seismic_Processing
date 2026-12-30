@@ -1,0 +1,6 @@
+Metric,Before,After
+Deep/Shallow RMS ratio (2–3 s / 0.5–1.5 s),0.0283,1.0163 (AGC) | 0.2434 (No AGC)
+Usable -6 dB bandwidth (1.0–3.2 s),21.4–29.5 Hz (8.2 Hz),Decon: 18.6–49.1 Hz | TVF: 20.5–46.4 Hz
+Peak |autocorr| around ~42 ms reverberation,0.490,0.243
+Narrow line reduction at 69.0 Hz,Present on f-k,-44.1% amplitude
+Narrow line reduction at 81.0 Hz,Present on f-k,-74.4% amplitude

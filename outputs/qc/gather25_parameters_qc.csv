@@ -1,0 +1,11 @@
+Step,Final Parameter,QC Justification
+1. Trace editing,Mute traces 1–5 & 91–96; flag 9–10 & 30,Removes dead/noisy edges (crest >23 at 93–96); avoids blind polarity flip on 9–10
+2. Notch filter,"69.0 Hz & 81.0 Hz, Q=35",Removes razor-sharp horizontal noise lines seen on 2D f-k spectrum
+3. Pre-gain bandpass,"20–70 Hz, 4th-order Butterworth (zero-phase)",Chosen from NB 07 Stage A/B filter panels; clears ground roll before gain
+4. Gain recovery,t² spherical divergence,Restores deep reflections without blowing up low-frequency ground roll
+5. Smooth top mute,"t = 0.12 + |x|/2500, 60 ms linear ramp",Removes direct/refracted waves without Gibbs ringing artifacts
+6. 2D f-k filter,"v_cut = 4500, taper = 1000",Attenuates steep residual ground roll up to 45 Hz; Difference QC clean
+7. Predictive decon,"2-gate (0.8–2.2 / 2.0–3.6 s), op=120/160 ms, gap=12 ms, WN=2%",Suppresses ~42 ms reverberation with better SNR than 2 ms spiking decon
+8. TVF,20–70 / 20–55 / 18–45 Hz (0.3 s blends),Preserves shallow highs while cutting deep high-frequency hiss
+9. Velocity & NMO,"t0=[0,0.8,1.15,1.74,2.28,3,4], V=[2200..4900], 30% mute",Aligned to semblance peaks; keeps Dix intervals physically smooth
+10. Scaling,No-AGC branch + 500 ms centered AGC branch,No-AGC preserves relative amp; 500 ms avoids 250 ms noise / 1000 ms shadow
